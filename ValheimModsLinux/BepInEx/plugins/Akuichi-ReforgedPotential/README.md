@@ -18,6 +18,7 @@ This Mod solves that problem while trying to keep a balanced experience.
 `akuichi.ReforgedPotential.cfg`
 
 The mod features highly configurable settings
+Some settings may not reflect what's in the current version but the config file still holds the accurate descriptions
 
 <details>
 <summary><b>Server Only</b></summary>
@@ -37,6 +38,7 @@ The mod features highly configurable settings
 |---------------|--------------------|-----------------|
 | Upgrade Chance                                    | 1 (100%)  | The chance for an upgrade to succeed </br> <b>(Ex. 1 = Item will always upgrade without failure, 0 = Item will trigger failure)</b> |
 | Break Chance                                      | 0 (0%)    | Whenever an upgrade fails, this is the chance that will determine if the equipment will break or degrade </br> <b>(Ex. 1 = Item will always break on upgrade failure, 0 = Item will just degrade 1 level on upgrade failure)</b> |
+| Use Custom Chances from Json file                 | false     | If true, you can map out custom values for upgrade/break chances per level. If false, the default upgrade chances will be used </br><b>(See upgrade_chances.json)</b> |
 | Consume Idols Only On Failure                     | false     | If true, idols are just consumed and the item doesn't lose a level </br><b>(Triggering a break still removes the item)</br> |
 | Cost Start                                        | 1         | This is the starting idol cost for upgrades before any additional calculations are made |
 | Cost Increase Per Interval                        | 1         | Additional ingredient cost each time the cost scaling interval is reached starting at <b>Cost Scaling Level Start.</b> </br> <b>(Starting at level X, the upgrade cost increases by this amount every Y levels. For example, with an increase of 1 every 2 levels starting at level 6: levels 1–5 cost 1, levels 6–7 cost 2, levels 8–9 cost 3, and so on.)</b>|
@@ -127,6 +129,17 @@ The mod features highly configurable settings
 | Flametal Battle Idol          | `FlametalNew:10,CharredBone:15`                | Ingredients for the Flametal Battle Idol. Use comma-separated entries in the format `PrefabName:Amount`.                                                            |
 | Bloodgold Protection Idol      | `Gold:10,Coins:40,AncientCoin:10`             | Ingredients for the Bloodgold Protection Idol. Use comma-separated entries in the format `PrefabName:Amount`.                                                      |
 | Bloodgold Battle Idol          | `Gold:10,Coins:40,AncientCoin:10`             | Ingredients for the Bloodgold Battle Idol. Use comma-separated entries in the format `PrefabName:Amount`.                                                          |
+
+</details>
+
+<details>
+<summary><b>Vanilla Recipe Fixes</b></summary>
+</br>
+
+| Config name                   | Default Value          | Description                                                                                                                                       |
+|-------------------------------|------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
+| Patch Vanilla Upgrader Recipes | true | If true, some known recipes that uses the wrong upgrader resources will be patched; </br><b>(Ex. Headdress of the Bear will now ask for Bronze Protection Idol instead of Black Marble Protection Idol)</b> |
+| Patch Vanilla Capes | true | If true, capes that start with 1 armor will now use the Wooden Idol as its base. </br><b>(Affected: Linen Cape, Lox Cape, Troll Cape, Wolf Cape)</b> |
 
 </details>
 

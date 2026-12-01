@@ -1,3 +1,27 @@
+# 2.0.11
+* Removed upgrade_chances.json file
+* `Use Custom Chances from Json file` is now `Use Custom Chances` and is changed to a string value for simplicity.
+* New `Refund Idols On Success` Setting: If true, the used idols for upgrading are returned when the upgrade succeeds
+* New `Require Full Upgrade` Setting: If true, the item must be fully upgraded before it can utilize the Forge of Potential.
+* Shields now follow a 3-step idol progression for balancing, values can be changed under Boss Progression category but still follows the 3-step rule when Boss Progression is disabled
+
+
+# 2.0.10
+* New `Use Custom Chances from Json file` Setting: If true, you can map out custom values for upgrade/break chances per level. If false, the default upgrade chances will be used (See upgrade_chances.json)
+* Fixed Max Level Cap setting not being applied when Boss Progression is turned off.
+
+# 2.0.9
+* Fixed more vanilla recipes under Patch Vanilla Upgrader Recipes
+* Changed required idols for: Splitnir and variants, Abyssal Razor, Skoll and Hati, Nord knucklechains, Early Axes, Draugr Fang, and Iron Axe.
+* Changed Feather Cape and Askvin Cloak to also use Wooden Idol when Patch Vanilla Capes is enabled.
+
+# 2.0.8
+* New `Patch Vanilla Upgrader Recipes` Setting: If true, some known recipes that uses the wrong upgrader resources will be patched;
+* 	Headdress of the Bear now uses Bronze Protection Idol instead of Black Marble Protection Idol
+*   Jotun Bane now uses Black Marble Battle Idol instead of Black Metal Battle Idol
+*   Helmet of the Protector now has Bloodgold Protection Idol which now allows it to be upgradeable in the FoP
+* New `Patch Vanilla Capes` Setting: If true, capes that start with 1 armor will now use the Wooden Idol as its base; (Affected: Linen Cape, Lox Cape, Troll Cape, Wolf Cape)
+
 # 2.0.7
 * Updated README.md
 * Made hidden mechanic toggle-able `Allow Extra Upgrade Limit On Current Tier` Setting: 	when enabled, the current boss tier allows an extra upgrade level on the current tier's base upgrade limit.

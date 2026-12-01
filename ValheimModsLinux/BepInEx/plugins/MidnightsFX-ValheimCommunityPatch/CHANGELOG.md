@@ -1,5 +1,133 @@
 # Changelog
 
+**0.48.0**
+```
+- Updated for Valheim 1.0.30
+- Removes the fixes Valheim 1.0.30 added
+    - players positions ghosting when teleporting
+    - building pieces loading slightly turned
+    - grass camera culling and performance changes
+    - Smoke performance & allocation fixes
+- Improved resiliance of other fixes when one breaks
+```
+
+**0.47.0**
+```
+- Joining a server reuses the world map from your last visit instead of building it again
+- Only players who hit a boss get credit for killing it
+- Improves compatibility with AVX, FarLands and SteadyFrame
+- Minor optimizations to reduce slow frames
+- Adds an option that stops the one-time freeze when a location loads for the first time
+```
+
+**0.46.0**
+```
+- Crashfix: Itemstands placed before 1.0 with a cape no longer crash the game
+    - Armor stands from worlds made before the Deep North update no longer lose their shield, cape and utility items.
+- Bugfix: Fixes recipes not being learned once all of their ingredients are known
+- Bugfix: Closes cracks in the ground along zone borders, where the sky or water showed through.
+    - Terrain edits made just after arriving somewhere are no longer lost on one side of a zone border.
+- Bugfix: Treasure chests now count once in your stats instead of on every open, and opening them no longer logs a warning.
+    - Opening a meadows chest, wardrobe or other chest that should count nothing no longer adds felled birch trees to your stats.
+- Significantly improves performance of large building areas
+```
+
+**0.45.0**
+```
+- Grass around the player is now built in the same order, significantly increasing grass build speed.
+- Improves compatibility with FarLands and SteadyFrame
+```
+
+**0.44.0**
+```
+- Wood fence gate no longer takes rain damage, matching the wood fence.
+- Adds compatibility for the previous game version, for those that run on default_old.
+- Duplicated terrain compilers caused primarily by multiple players in the deep north now cleanup and attempt to keep the most modified terrain
+```
+
+**0.43.1**
+```
+- Terrain is built faster while exploring
+```
+
+**0.43.0**
+```
+- Building pieces no longer come back slightly turned after the world is saved and loaded.
+    - Adds an optional repair, off by default. To use, enable, then load the world and save.
+- Fixes errors after going through a portal when used with Fires Ghetto Networking (FGN) Spread Terrain Rebuilds.
+  - Fixes water seams when used with FGN
+- Terrain lighting no longer loses its shading on some tiles when another mod delays terrain building.
+```
+
+**0.42.0**
+```
+- The Anti-Sting Concoction now works on Deathsquitos run by another player's game.
+- A Pufferfish on an item stand no longer floods the game log while something touches it.
+- Items dropped in Ashlands ruins now despawn over time like anywhere else outside a player's base.
+- Creatures no longer spawn inside a base on low graphics settings or a slow machine.
+- Burning fires and footsteps in Deep North snow no longer slow the game to a crawl by constantly saving the ground.
+```
+
+**0.41.0**
+```
+- The biome fix no longer turns biomes added by other mods into Ocean
+- Entering a dungeon no longer risks an endless black loading screen when another mod keeps throwing errors or part of the dungeon fails to build.
+- Ground where black forest meets plains no longer shines extremely brightly in the sun
+- Hundreds of creatures loaded in one place, such as a huge breeding pen, no longer drop the game to a slideshow.
+- Improves compatibility with Valheim Performance Overhaul
+- The scythe now harvests Magecaps, Jotun Puffs, mushrooms, dandelions, thistles, fiddleheads and smoke puffs.
+- Fix for rare drops not being counted
+    - Every star level of a creature now shares one rare drop countdown, giving you more consistent and better chances are rare drops for every kill.
+    - A rare drop now pays out at its listed chance from the first kill, instead of about half of it.
+    - Browsing characters on the main menu no longer mixes their rare drop progress.
+- Fixes ghost player copies, from portaling
+```
+
+**0.40.0**
+```
+- Breaking a Staff of Protection shield now levels the caster's Blood Magic instead of the wearer's.
+- Shields, including the Staff of Protection's and Fuling shamans', are no longer used up by chop and pickaxe damage that cannot hurt whoever wears them.
+```
+
+**0.39.1**
+```
+- Updated for Valheim 1.0.21.
+- Food cooked on a shared cooking station is credited to the player who added it
+- Reduce dungeon relight timing from 1-8 frames to 1
+```
+
+**0.39.0**
+```
+- Creatures no longer keep rebuilding their navigation due to unsorted path ordering nodes (Thanks Warp)
+- Grass uses much less memory and takes less time to draw, most noticeably with a raised grass distance.
+- Objects left behind by a removed mod no longer flood the log; they are reported once per prefab with a summary at logout.
+- The HUD's pixel alignment no longer rewrites itself every frame.
+- Mods' config file watchers no longer each re-read the same folders on every poll, which cuts background work and garbage collection pauses.
+- Inventory tabs and buttons no longer play their click sound twice (Thanks Krosshair)
+- Lighting no longer breaks and sweeps back in after portals, dungeon doors, logging in or respawning (Thanks Krosshair)
+- A lightning flash no longer stays baked into the lighting for seconds (Thanks Krosshair)
+```
+
+**0.38.0**
+```
+- Leviathans, meteorites and similar rocks no longer get stuck unbreakable after a hit the game cannot trace back to whoever made it (Thanks searica)
+- Status effects are looked up faster, most noticeably in large mod packs (Thanks searica)
+- Effects that strike back when you are hit, like frost orbs, now react before a shield absorbs the hit, whichever was applied first (Thanks searica)
+- Regen from status effects no longer depends on the order they were applied (Thanks searica)
+```
+
+**0.37.0**
+```
+- The Love Potion attracts starred trolls again, including during troll raids and for every player in multiplayer.
+- Improves frozen water compatibility with season mods
+- Creatures keep finding paths after sailing or portalling past busy coasts
+- The hammer build menu no longer slows down and holds on to more memory the longer you play.
+- Returning to the main menu no longer leaves the old menu and inventory screen in memory.
+- Being disconnected with the settings window open no longer breaks later graphics setting changes.
+- Beehives, fermenters, spinning wheels and other looping sounds no longer go silent after they stop and start again or when a different machine or fire is closer.
+- The crafting screen at a workbench no longer slows the game down when mods add a lot of recipes (Thanks redseiko)
+```
+
 **0.36.1**
 ```
 - Fixes terrain near biome borders being colored as a different biome than the map and its vegetation show.

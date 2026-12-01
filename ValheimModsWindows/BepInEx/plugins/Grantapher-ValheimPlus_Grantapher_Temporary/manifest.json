@@ -1,6 +1,6 @@
 {
     "name": "ValheimPlus_Grantapher_Temporary",
-    "version_number": "10.3.0",
+    "version_number": "10.4.0",
     "website_url": "https://discord.gg/WU69A2JTcn",
     "description": "A (not so) temporary Valheim Plus fork. Provides many configurable game tweaks.",
     "dependencies": [
