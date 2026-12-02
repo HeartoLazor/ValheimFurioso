@@ -1,9 +1,0 @@
-{
-  "name": "PerfectProximityVoice",
-  "version_number": "0.5.8",
-  "website_url": "",
-  "description": "Proximity voice chat with Opus compression, server-side distance filtering, and per-player volume.",
-  "dependencies": [
-    "denikson-BepInExPack_Valheim-5.4.2350"
-  ]
-}

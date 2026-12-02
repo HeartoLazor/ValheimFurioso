@@ -1,9 +1,0 @@
-{
-    "name": "Enhanced BepInEx Configuration Manager",
-    "version_number": "0.1.1",
-    "website_url": "https://www.nexusmods.com/site/mods/529",
-    "description": "Nexus Configuration Manager. An enhanced, customizable version of the BepInEx Configuration Manager, made to work with more games and be more user-friendly.",
-    "dependencies": [
-		"denikson-BepInExPack_Valheim-5.4.2350"
-    ]
-}
